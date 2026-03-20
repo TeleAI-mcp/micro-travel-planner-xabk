@@ -1,2 +1,3 @@
-# micro-travel-planner-xabk
-Automated issue comment bot repository
+# Micro Travel Planner Xabk
+
+Automated issue comment bot repository.
